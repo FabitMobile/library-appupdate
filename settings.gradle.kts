@@ -4,7 +4,7 @@ pluginManagement {
         mavenCentral()
         gradlePluginPortal()
         maven("https://developer.huawei.com/repo/")
-        maven("https://artifactory-external.vkpartner.ru/artifactory/maven")
+        maven("https://nexus-external.rustore.ru/repository/maven-rustore-exposed")
     }
 }
 dependencyResolutionManagement {
@@ -13,7 +13,7 @@ dependencyResolutionManagement {
         google()
         mavenCentral()
         maven("https://developer.huawei.com/repo/")
-        maven("https://artifactory-external.vkpartner.ru/artifactory/maven")
+        maven("https://nexus-external.rustore.ru/repository/maven-rustore-exposed")
     }
 }
 

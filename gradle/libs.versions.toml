@@ -1,0 +1,22 @@
+[versions]
+agp = "9.1.1"
+kotlin = "2.2.21"
+coreKtx = "1.13.1"
+junit = "4.13.2"
+hmsAppservice = "6.8.0.300"
+hmsAgcp = "1.9.6.300"
+googleAppUpdate = "2.1.0"
+rustoreAppupdate = "10.5.2"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+hms-appservice = { group = "com.huawei.hms", name = "appservice", version.ref = "hmsAppservice" }
+hms-agcp = { group = "com.huawei.agconnect", name = "agcp", version.ref = "hmsAgcp" }
+google-appupdate-ktx = { group = "com.google.android.play", name = "app-update-ktx", version.ref = "googleAppUpdate" }
+rustore-appupdate = { group = "ru.rustore.sdk", name = "appupdate", version.ref = "rustoreAppupdate" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+jetbrains-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+android-library = { id = "com.android.library", version.ref = "agp" }

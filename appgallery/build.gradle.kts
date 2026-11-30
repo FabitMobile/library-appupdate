@@ -1,12 +1,13 @@
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+
 plugins {
-    id("com.android.library")
-    id("org.jetbrains.kotlin.android")
+    alias(libs.plugins.android.library)
     id("com.huawei.agconnect")
 }
 
 android {
     namespace = "ru.fabit.appupdate.appgallery"
-    compileSdk = 34
+    compileSdk = 37
 
     defaultConfig {
         minSdk = 24
@@ -25,19 +26,22 @@ android {
         }
     }
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
     }
-    kotlinOptions {
-        jvmTarget = JavaVersion.VERSION_17.toString()
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget.set(JvmTarget.JVM_21)
     }
 }
 
 dependencies {
     api(project(":core"))
 
-    implementation("androidx.core:core-ktx:1.9.0")
-    implementation("com.huawei.hms:appservice:6.8.0.300")
+    implementation(libs.androidx.core.ktx)
+    implementation(libs.hms.appservice)
 }
 
 apply(from = "../android_publish.gradle")
